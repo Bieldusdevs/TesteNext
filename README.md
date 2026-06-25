@@ -7,7 +7,10 @@ Projeto convertido para uma stack premium moderna, pronto para Vercel:
 - **Tailwind CSS**
 - **Framer Motion** para loader, transições, cursor e modais
 - **GSAP + ScrollTrigger** para animações cinematográficas em scroll
+- **GSAP Draggable** para intro drag-and-drop 2D do anel na mão
 - **Three.js / React Three Fiber** para rotação 3D de produto
+- **Drei + Postprocessing-ready** para helpers 3D, bloom e glow em evolução
+- **Howler.js** para som elegante de cristal
 - **Stripe Checkout** via API Route
 - **Sanity CMS-ready** para catálogo/editorial
 - **Prisma + PostgreSQL-ready** para banco próprio, pedidos e produtos
@@ -50,6 +53,24 @@ NEXT_PUBLIC_SANITY_PROJECT_ID=...
 NEXT_PUBLIC_SANITY_DATASET=production
 DATABASE_URL=postgresql://...
 ```
+
+## Entrada cinematográfica drag-and-drop
+
+Implementada em:
+
+```txt
+app/components/IntroExperience.tsx
+```
+
+Recursos:
+
+- Imagem ultra realista da mão em `public/assets/hand-intro.png`.
+- Anel PNG/cutout em `public/assets/ring-drag.png`.
+- Drag and drop 2D com **GSAP Draggable** no desktop.
+- Versão mobile simplificada: toque no anel para continuar.
+- Botão obrigatório **Skip intro**.
+- Glow no encaixe, partículas douradas, flash, escurecimento rápido, som de cristal com **Howler.js** e transição blur + zoom para o site.
+- Áudio local em `public/audio/crystal.wav`.
 
 ## Stripe
 
@@ -102,6 +123,7 @@ app/
   api/checkout/route.ts
   components/
     Cursor.tsx
+    IntroExperience.tsx
     Loader.tsx
     LuxuryStore.tsx
     ProductOrb.tsx
@@ -119,6 +141,10 @@ public/assets/
   necklace.png
   earrings.png
   bracelet.png
+  hand-intro.png
+  ring-drag.png
+public/audio/
+  crystal.wav
 prisma/schema.prisma
 sanity/product.schema.ts
 ```

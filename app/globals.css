@@ -55,4 +55,14 @@ button, a { cursor: none; }
 }
 .editorial-line:hover::after { width: 100%; }
 
+.ring-target {
+  box-shadow: 0 0 0 rgba(241,221,174,0), inset 0 0 22px rgba(241,221,174,.12);
+}
+.ring-target-hot {
+  border-color: rgba(241,221,174,.98) !important;
+  background: rgba(241,221,174,.2) !important;
+  box-shadow: 0 0 54px rgba(241,221,174,.72), inset 0 0 28px rgba(241,221,174,.22) !important;
+  transform: translate(-50%, -50%) scale(1.12);
+}
+
 ::selection { background: rgba(200,169,106,.35); color: #fff; }
