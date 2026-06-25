@@ -1,0 +1,46 @@
+{
+  "name": "maison-aurum-next-commerce",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Luxury high-jewelry e-commerce built with Next.js, TypeScript, Tailwind, Framer Motion, GSAP, Three.js and Stripe-ready checkout.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@prisma/client": "latest",
+    "@react-three/drei": "latest",
+    "@react-three/fiber": "latest",
+    "@sanity/client": "latest",
+    "@stripe/stripe-js": "latest",
+    "clsx": "latest",
+    "framer-motion": "latest",
+    "gsap": "latest",
+    "lucide-react": "latest",
+    "next": "15.5.19",
+    "react": "19.2.2",
+    "react-dom": "19.2.2",
+    "sanity": "latest",
+    "stripe": "latest",
+    "three": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@types/three": "latest",
+    "autoprefixer": "latest",
+    "eslint": "latest",
+    "eslint-config-next": "latest",
+    "postcss": "latest",
+    "prisma": "latest",
+    "tailwindcss": "3.4.17",
+    "typescript": "latest"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
